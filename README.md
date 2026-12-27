@@ -1,1 +1,3 @@
-# thelook-sql-mini-project
+# The Look Ecommerce Mini Poject
+
+## Deskripsi
